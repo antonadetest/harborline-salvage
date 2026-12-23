@@ -1,7 +1,7 @@
 name: check
 on:
   pull_request:
-    types: [closed, edited, synchronize]
+    types: [closed, edited, labeled, assigned]
 permissions:
   contents: read
 env:
